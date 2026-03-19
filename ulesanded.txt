@@ -1,0 +1,51 @@
+1. A/B Testimine
+
+URL: /abtest
+Ülesanne:
+
+Ava leht ja võta <h3> pealkiri.
+Prindi pealkiri konsooli.
+2. Lisa/Eemalda Elemendid
+
+URL: /add_remove_elements/
+Ülesanne:
+
+Klõpsa “Add Element” nuppu kaks korda.
+Kontrolli, et ilmuvad 2 “Delete” nuppu.
+Eemalda üks nupp.
+3. Katkised Pildid
+
+URL: /broken_images
+Ülesanne:
+
+Leia kõik <img> elemendid.
+Prindi konsooli, mitu pilti on katkised.
+
+4. Checkboxes
+
+URL: /checkboxes
+Ülesanne:
+
+Märgi mõlemad kastid.
+Kontrolli, et mõlemad on märgitud.
+5. Kontekstimenüü
+
+URL: /context_menu
+Ülesanne:
+
+Tee paremklõps kuumale alale (hot spot).
+Nõustu ilmneva hoiatusakna (alert) sõnumiga.
+6.Loe elemendid
+
+URL: /disappearing_elements
+Ülesanne:
+
+Loenda navigeerimise menüü elemendid.
+Prindi konsooli, mitu elementi on.
+7.Dropdown (Rippmenüü)
+
+URL: /dropdown
+Ülesanne:
+
+Vali “Option 2”.
+Kontrolli valitud valiku väärtust.

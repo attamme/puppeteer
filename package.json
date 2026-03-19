@@ -1,0 +1,17 @@
+{
+  "name": "puppeteer",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "the_internet_tests.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "internet": "node the_internet_tests.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.39.1"
+  },
+  "devDependencies": {}
+}
